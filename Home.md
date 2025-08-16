@@ -5,7 +5,7 @@ This wiki complements the [README](https://github.com/haiphucnguyen/askimo/blob/
 
 ---
 
-## 📚 Documentation
+## Documentation
 
 - [Commands Reference](https://github.com/haiphucnguyen/askimo/blob/main/docs/commands.md)
 - [Creating a New Chat Model](https://github.com/haiphucnguyen/askimo/blob/main/docs/creating-new-chat-model.md)
